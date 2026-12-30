@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rain Process — Ocean to aquifer</title>
+  <meta name="description" content="Rain Process is a concept for bringing coastal seawater onto land, purifying it, and using the freshwater to help restore salt beds. Aquifer recharge is the wider goal. Concept only: no approvals, funding, or sites are confirmed.">
+  <link rel="canonical" href="https://rainprocess.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Rain Process">
+  <meta property="og:title" content="Rain Process — Ocean to aquifer">
+  <meta property="og:description" content="A concept for bringing coastal seawater onto land, purifying it, and using the freshwater to help restore salt beds. Aquifer recharge is the wider goal.">
+  <meta property="og:url" content="https://rainprocess.com/">
+  <meta property="og:image" content="https://rainprocess.com/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Rain Process — Ocean to aquifer">
+  <meta name="twitter:description" content="A concept for bringing coastal seawater onto land, purifying it, and using the freshwater to help restore salt beds. Aquifer recharge is the wider goal.">
+  <meta name="twitter:image" content="https://rainprocess.com/og.png">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./">
+        <img class="brand-mark" src="favicon.svg" width="40" height="40" alt="">
+        <span class="brand-text">
+          <span class="brand-name">Rain Process</span>
+          <span class="brand-domain">rainprocess.com</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Project views">
+        <a href="./" aria-current="page">Process overview</a>
+        <a href="simulator/">Flow simulator</a>
+        <a href="proposal/">Proposal</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap" data-overview>
+    <section class="hero">
+      <div>
+        <p class="eyebrow">Water infrastructure concept</p>
+        <h1>Ocean <em>to</em> aquifer.</h1>
+      </div>
+      <p class="lede">A concept that brings coastal seawater onto land, purifies it, and uses the freshwater to help restore salt beds. Aquifer recharge is the wider goal.</p>
+    </section>
+
+    <div class="notice-row">
+      <span class="pill">Concept only</span>
+      <span class="pill">No approvals, funding, or sites confirmed</span>
+    </div>
+
+    <p class="callout">White paper in preparation.</p>
+
+    <figure class="figure-card">
+      <div class="figure-toolbar">
+        <p class="figure-kicker"><strong>FIG. 01</strong> Above-ground solar corridor</p>
+        <label class="toggle">
+          <span>Aquifer layer</span>
+          <input id="aquifer-toggle" type="checkbox" checked>
+          <span class="toggle-ui" aria-hidden="true"></span>
+        </label>
+      </div>
+      <div class="diagram-wrap">
+        <svg class="diagram" viewBox="0 0 1200 430" role="img" aria-labelledby="diagram-title diagram-desc">
+          <title id="diagram-title">Above-ground solar corridor, conceptual cross-section</title>
+          <desc id="diagram-desc">Cross-section from the ocean on the left to inland hills and a house on the right. A screened intake draws seawater into an elevated pipeline. The drawing shows photovoltaic panels, a solar-thermal collector, a robotic cleaning unit, steam vents, water pickup points, a dashed existing corridor, and a recharge line into an underground aquifer. Conceptual, not to scale.</desc>
+          <defs>
+            <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#eef3ef"/>
+              <stop offset="1" stop-color="#e3ebe6"/>
+            </linearGradient>
+            <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#4d8ea0"/>
+              <stop offset="1" stop-color="#2f6b7c"/>
+            </linearGradient>
+          </defs>
+          <rect width="1200" height="430" fill="url(#sky)"/>
+          <circle cx="632" cy="54" r="20" fill="#e2b84a"/>
+          <g stroke="#e2b84a" stroke-width="2.2" stroke-linecap="round">
+            <path d="M632 24v-9M632 84v9M602 54h-9M662 54h9M611 33l-6-6M653 75l6 6M653 33l6-6M611 75l-6 6"/>
+          </g>
+
+          <path d="M198 168c28-34 62-58 118-70 78-16 128 10 186 22 70 14 108-22 168-10 78 16 118 40 186 30 70-10 112-38 186-22 54 12 96 8 158-8v322H198V168z" fill="#e0cba4"/>
+          <path d="M198 214c70 8 130-2 210 12 96 16 150-10 246 8 90 16 160-8 250 6 80 12 150 2 296 8v182H198V214z" fill="#d2b888"/>
+          <path d="M198 262c90 12 160-8 260 8 110 16 180-12 290 6 90 14 170-4 260 8 70 8 120 2 192 8v138H198V262z" fill="#c4a574"/>
+          <path d="M198 312c100 10 180-6 280 8 120 16 190-8 300 8 80 10 160-2 240 6 60 6 110 2 182 6v90H198V312z" fill="#b08d5c"/>
+
+          <path d="M0 168h176c18 0 28 18 34 42 8 34-2 78-12 220H0V168z" fill="url(#sea)"/>
+          <path d="M176 168c16 8 26 28 30 52" fill="none" stroke="#d7c39a" stroke-width="10"/>
+          <path d="M18 190c34 6 68 6 102 0M22 210c36 6 72 6 108 0M28 230c34 6 68 6 102 0M34 250c32 5 64 5 96 0" fill="none" stroke="#d5eef2" stroke-width="2" opacity="0.55"/>
+
+          <path d="M86 228h58c16 0 24-22 30-46 8-30 26-50 58-58" fill="none" stroke="#2f6f86" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+          <g stroke="#1f4d5c" stroke-width="3.5" stroke-linecap="round">
+            <path d="M74 216v28M90 216v28M106 216v28M122 216v28"/>
+          </g>
+          <rect x="70" y="210" width="58" height="8" rx="2" fill="#1f4d5c"/>
+
+          <path d="M232 124c62-10 112 8 168 10 78 2 112-30 176-18 70 14 104 36 168 30 72-8 112-32 184-18 54 10 96 8 140-6" fill="none" stroke="#2f6f86" stroke-width="8" stroke-linecap="round"/>
+          <path d="M400 134c78 2 112-30 176-18 70 14 104 36 168 30" fill="none" stroke="#c4783a" stroke-width="8" stroke-linecap="round"/>
+          <path d="M744 146c72-8 112-32 184-18 54 10 96 8 140-6" fill="none" stroke="#6f9f78" stroke-width="7" stroke-linecap="round"/>
+          <path d="M1068 122c10 18 16 40 16 70v86" fill="none" stroke="#2f739c" stroke-width="7" stroke-linecap="round"/>
+
+          <g stroke="#8a7350" stroke-width="2.5">
+            <path d="M268 132v28M332 128v30M470 136v26M620 118v30M760 148v24M900 132v28M1008 126v30"/>
+          </g>
+
+          <path d="M250 176c90 16 160 4 250 18 100 16 160-8 260 8 80 12 150 2 240-8" fill="none" stroke="#7d6848" stroke-width="2.5" stroke-dasharray="7 8"/>
+
+          <g>
+            <g transform="translate(246 96) rotate(-18)">
+              <rect width="62" height="30" rx="2" fill="#1b3f4a"/>
+              <path d="M4 6h16v8H4zm20 0h16v8H24zm20 0h14v8H44zM4 16h16v8H4zm20 0h16v8H24zm20 0h14v8H44z" fill="#7eb7c4"/>
+              <path d="M31 30v16" stroke="#5c4a32" stroke-width="3"/>
+            </g>
+            <g transform="translate(314 88) rotate(-18)">
+              <rect width="62" height="30" rx="2" fill="#1b3f4a"/>
+              <path d="M4 6h16v8H4zm20 0h16v8H24zm20 0h14v8H44zM4 16h16v8H4zm20 0h16v8H24zm20 0h14v8H44z" fill="#7eb7c4"/>
+              <path d="M31 30v16" stroke="#5c4a32" stroke-width="3"/>
+            </g>
+            <g transform="translate(500 148) rotate(-10)">
+              <rect width="54" height="26" rx="2" fill="#1b3f4a"/>
+              <path d="M4 5h14v7H4zm18 0h14v7H22zm18 0h10v7H40zM4 14h14v7H4zm18 0h14v7H22zm18 0h10v7H40z" fill="#7eb7c4"/>
+              <path d="M27 26v16" stroke="#5c4a32" stroke-width="3"/>
+            </g>
+          </g>
+
+          <path d="M598 96c34-28 78-28 112 0" fill="none" stroke="#8d7348" stroke-width="5" stroke-linecap="round"/>
+          <path d="M654 78v28" stroke="#5c4a32" stroke-width="3"/>
+          <rect x="646" y="104" width="18" height="12" rx="2" fill="#f4efe4" stroke="#1e4a38" stroke-width="2"/>
+          <path d="M632 42l22 28" stroke="#e2b84a" stroke-width="2" opacity="0.8"/>
+
+          <rect x="700" y="112" width="34" height="20" rx="5" fill="#f7f3ea" stroke="#c4783a" stroke-width="2"/>
+          <circle cx="710" cy="122" r="2.4" fill="#c4783a"/>
+          <circle cx="724" cy="122" r="2.4" fill="#c4783a"/>
+          <path d="M708 132v10M726 132v10" stroke="#c4783a" stroke-width="2"/>
+
+          <g fill="#5f8f6a">
+            <rect x="812" y="92" width="9" height="42" rx="2"/>
+            <rect x="868" y="82" width="9" height="46" rx="2"/>
+            <rect x="924" y="90" width="9" height="42" rx="2"/>
+          </g>
+          <path d="M816 84c10-18 22-18 30 0M872 74c10-18 22-18 30 0M928 82c10-18 22-18 30 0" fill="none" stroke="#d5e3d8" stroke-width="4" stroke-linecap="round"/>
+          <path d="M820 70c8-14 18-14 24 0M876 60c8-14 18-14 24 0M932 68c8-14 18-14 24 0" fill="none" stroke="#e7efe9" stroke-width="3" stroke-linecap="round"/>
+
+          <g fill="#f7f3ea" stroke="#2f739c" stroke-width="2">
+            <rect x="978" y="128" width="24" height="32" rx="3"/>
+            <rect x="1012" y="132" width="24" height="32" rx="3"/>
+          </g>
+          <path d="M990 128v-10M1024 132v-10" stroke="#2f739c" stroke-width="2"/>
+          <path d="M1092 156l30-24 30 24v40h-60z" fill="#f7f3ea" stroke="#1e4a38" stroke-width="2"/>
+          <rect x="1114" y="166" width="14" height="18" fill="#cbb48a"/>
+          <path d="M1048 168c18 8 36 10 52 4" fill="none" stroke="#6f9f78" stroke-width="2" opacity="0.7"/>
+          <path d="M1070 188c-8-16-4-28 8-34M1094 196c-6-14-2-26 10-32" fill="none" stroke="#6f9f78" stroke-width="2"/>
+
+          <g id="aquifer-layer" class="aquifer-layer">
+            <path d="M742 348c78-22 168-22 250 2 46 12 92 8 140-8v52c-58 14-112 16-176 4-86-16-150-8-214 10z" fill="#3d9693"/>
+            <path d="M760 356c70-12 150-10 230 8" fill="none" stroke="#d5eef0" stroke-width="2" opacity="0.45"/>
+            <path d="M1084 278v78" stroke="#2f739c" stroke-width="7" stroke-linecap="round"/>
+            <path d="M1074 348l10 14 10-14" fill="none" stroke="#2f739c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+            <text class="diagram-label" x="900" y="378" fill="#f4fbfa" font-family="Source Sans 3, sans-serif" font-size="15" font-weight="700" letter-spacing="1.6">AQUIFER</text>
+          </g>
+
+          <text class="diagram-label" x="248" y="188" fill="#1b2a22" font-family="Source Sans 3, sans-serif" font-size="14" font-weight="700" letter-spacing="1.3">PV POWER</text>
+          <text class="diagram-label" x="548" y="78" fill="#1b2a22" font-family="Source Sans 3, sans-serif" font-size="14" font-weight="700" letter-spacing="1.3">SOLAR HEAT</text>
+          <text class="diagram-label" x="888" y="68" fill="#1b2a22" font-family="Source Sans 3, sans-serif" font-size="14" font-weight="700" letter-spacing="1.3">STEAM VENTS</text>
+          <text class="diagram-label" x="968" y="178" fill="#1b2a22" font-family="Source Sans 3, sans-serif" font-size="14" font-weight="700" letter-spacing="1.3">WATER PICKUP</text>
+          <text class="diagram-label" x="430" y="228" fill="#5c4a32" font-family="Source Sans 3, sans-serif" font-size="14" font-weight="700" letter-spacing="1.3">EXISTING CORRIDOR</text>
+
+          <g class="stage-marker" data-marker="01" tabindex="0" role="button" aria-label="Stage 01, ocean intake">
+            <circle class="ring" cx="118" cy="176" r="17"/>
+            <text x="118" y="181" text-anchor="middle" fill="#fff" font-family="Source Sans 3, sans-serif" font-size="12" font-weight="700">01</text>
+          </g>
+          <g class="stage-marker" data-marker="02" tabindex="0" role="button" aria-label="Stage 02, solar-powered pumping">
+            <circle class="ring" cx="318" cy="58" r="17"/>
+            <text x="318" y="63" text-anchor="middle" fill="#fff" font-family="Source Sans 3, sans-serif" font-size="12" font-weight="700">02</text>
+          </g>
+          <g class="stage-marker" data-marker="03" tabindex="0" role="button" aria-label="Stage 03, concentrated solar heat">
+            <circle class="ring" cx="700" cy="36" r="17"/>
+            <text x="700" y="41" text-anchor="middle" fill="#fff" font-family="Source Sans 3, sans-serif" font-size="12" font-weight="700">03</text>
+          </g>
+          <g class="stage-marker" data-marker="04" tabindex="0" role="button" aria-label="Stage 04, robotic cleaning">
+            <circle class="ring" cx="736" cy="96" r="17"/>
+            <text x="736" y="101" text-anchor="middle" fill="#fff" font-family="Source Sans 3, sans-serif" font-size="12" font-weight="700">04</text>
+          </g>
+          <g class="stage-marker" data-marker="05" tabindex="0" role="button" aria-label="Stage 05, distributed vapor vents">
+            <circle class="ring" cx="868" cy="42" r="17"/>
+            <text x="868" y="47" text-anchor="middle" fill="#fff" font-family="Source Sans 3, sans-serif" font-size="12" font-weight="700">05</text>
+          </g>
+          <g class="stage-marker is-active" data-marker="06" tabindex="0" role="button" aria-label="Stage 06, freshwater access and recharge">
+            <circle class="ring" cx="1048" cy="58" r="17"/>
+            <text x="1048" y="63" text-anchor="middle" fill="#fff" font-family="Source Sans 3, sans-serif" font-size="12" font-weight="700">06</text>
+          </g>
+        </svg>
+      </div>
+      <figcaption class="figure-foot">
+        <ul class="legend">
+          <li><span class="swatch sea" aria-hidden="true"></span>Seawater</li>
+          <li><span class="swatch heat" aria-hidden="true"></span>Heated flow</li>
+          <li><span class="swatch steam" aria-hidden="true"></span>Steam line</li>
+          <li><span class="swatch fresh" aria-hidden="true"></span>Freshwater outlet</li>
+          <li data-legend-aquifer><span class="swatch aquifer" aria-hidden="true"></span>Aquifer</li>
+        </ul>
+        <p class="scale-note">Conceptual · Not to scale</p>
+        <p class="diagram-help">Numbered markers match the six stages below.</p>
+      </figcaption>
+    </figure>
+
+    <div class="section-head">
+      <h2>The six stages</h2>
+      <p>Select a stage to explore the process.</p>
+    </div>
+
+    <div class="stages" role="group" aria-label="Process stages">
+      <button class="stage-btn" type="button" data-stage="01" aria-pressed="false">
+        <span class="stage-top"><svg class="stage-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8c3-3 6-3 9 0s6 3 9 0M3 14c3-3 6-3 9 0s6 3 9 0" fill="none" stroke="currentColor" stroke-width="2"/></svg><span class="stage-num">01</span></span>
+        <h3>Ocean intake</h3>
+        <p>Draw and screen seawater at the coast.</p>
+      </button>
+      <button class="stage-btn" type="button" data-stage="02" aria-pressed="false">
+        <span class="stage-top"><svg class="stage-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1" stroke="currentColor" stroke-width="2"/></svg><span class="stage-num">02</span></span>
+        <h3>Solar-powered pumping</h3>
+        <p>Move seawater inland through pipes above ground.</p>
+      </button>
+      <button class="stage-btn" type="button" data-stage="03" aria-pressed="false">
+        <span class="stage-top"><svg class="stage-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 16c4-8 12-8 16 0" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 4v4M8 14h8" stroke="currentColor" stroke-width="2"/></svg><span class="stage-num">03</span></span>
+        <h3>Concentrated solar heat</h3>
+        <p>Focus sunlight to heat the flow and produce steam.</p>
+      </button>
+      <button class="stage-btn" type="button" data-stage="04" aria-pressed="false">
+        <span class="stage-top"><svg class="stage-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="8" width="12" height="9" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="9.5" cy="12.5" r="1" fill="currentColor"/><circle cx="14.5" cy="12.5" r="1" fill="currentColor"/></svg><span class="stage-num">04</span></span>
+        <h3>Robotic cleaning</h3>
+        <p>Remove scale and debris inside the pipes.</p>
+      </button>
+      <button class="stage-btn" type="button" data-stage="05" aria-pressed="false">
+        <span class="stage-top"><svg class="stage-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 18c0-4 2-5 2-8M12 18c0-5 2-6 2-10M16 18c0-4 2-5 2-8" fill="none" stroke="currentColor" stroke-width="2"/></svg><span class="stage-num">05</span></span>
+        <h3>Distributed vapor vents</h3>
+        <p>Release surplus steam at vent points along the route.</p>
+      </button>
+      <button class="stage-btn" type="button" data-stage="06" aria-pressed="true">
+        <span class="stage-top"><svg class="stage-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c4 6 6 8 6 11a6 6 0 1 1-12 0c0-3 2-5 6-11z" fill="none" stroke="currentColor" stroke-width="2"/></svg><span class="stage-num">06</span></span>
+        <h3>Freshwater access and recharge</h3>
+        <p>Supply community pickup sites and route water to recharge.</p>
+      </button>
+    </div>
+
+    <div class="stage-detail" aria-live="polite">
+      <h3 data-stage-title>Freshwater access and recharge</h3>
+      <p data-stage-detail>Route steam to controlled condensers and test and treat the recovered water before any use. Community pickup sites can offer container filling or protected pump connections to approved local lines. A separate outlet can supply permitted aquifer recharge. Purified water may also be studied for salt-bed restoration where rewetting is appropriate.</p>
+    </div>
+
+    <div class="callout">
+      <p>Evaporating water takes a lot of heat. A pilot would measure how much energy the solar heat and steam vent design needs. Some salt flats need to stay dry or saline.</p>
+    </div>
+
+    <div class="design-note">
+      <p><strong>Design note:</strong> Vents can add moisture, but cannot reliably deliver clouds or rain to a target area. Community supply, salt-bed restoration, and aquifer recharge rely on controlled condensation, with testing and treatment suited to each use. Vented steam is not recovered water. Concentrated brine needs approved disposal.</p>
+      <a class="text-link" href="simulator/">Explore the flow model →</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>(c) 2026 Rain Process</p>
+      <p><a href="mailto:rainprocess@pmseries.com?subject=Rain%20Process">rainprocess@pmseries.com</a></p>
+    </div>
+  </footer>
+  <script src="js/site.js"></script>
+</body>
+</html>
