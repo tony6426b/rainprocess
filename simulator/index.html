@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Flow simulator — Rain Process</title>
+  <meta name="description" content="An illustrative water balance for the Rain Process concept. Adjust intake, evaporation, and steam capture. This is not a forecast of solar output, rainfall, or site capacity.">
+  <link rel="canonical" href="https://rainprocess.com/simulator/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Rain Process">
+  <meta property="og:title" content="Flow simulator — Rain Process">
+  <meta property="og:description" content="An illustrative water balance for the Rain Process concept. Not a forecast of solar output, rainfall, or site capacity.">
+  <meta property="og:url" content="https://rainprocess.com/simulator/">
+  <meta property="og:image" content="https://rainprocess.com/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Flow simulator — Rain Process">
+  <meta name="twitter:description" content="An illustrative water balance for the Rain Process concept. Not a forecast of solar output, rainfall, or site capacity.">
+  <meta name="twitter:image" content="https://rainprocess.com/og.png">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../">
+        <img class="brand-mark" src="../favicon.svg" width="40" height="40" alt="">
+        <span class="brand-text">
+          <span class="brand-name">Rain Process</span>
+          <span class="brand-domain">rainprocess.com</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Project views">
+        <a href="../">Process overview</a>
+        <a href="./" aria-current="page">Flow simulator</a>
+        <a href="../proposal/">Proposal</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">Water infrastructure concept</p>
+        <h1>Ocean <em>to</em> aquifer.</h1>
+      </div>
+      <p class="lede">A concept that brings coastal seawater onto land, purifies it, and uses the freshwater to help restore salt beds. Aquifer recharge is the wider goal.</p>
+    </section>
+
+    <form class="sim-card" data-simulator>
+      <p class="eyebrow">Illustrative water balance</p>
+      <h2>Flow simulator</h2>
+      <p class="sim-intro">Adjust intake, evaporation, and steam capture, then split the recovered water between community supply and aquifer recharge. This is a water balance, not a forecast of solar output, rainfall, or site capacity. Settings are temporary. The figures are illustrative only.</p>
+
+      <div class="sim-layout">
+        <div>
+          <div class="slider-field">
+            <div class="slider-row">
+              <label for="intake">Seawater intake</label>
+              <output data-out-intake for="intake">1,000 m³/day</output>
+            </div>
+            <input id="intake" name="intake" type="range" min="0" max="5000" step="50" value="1000">
+          </div>
+          <div class="slider-field">
+            <div class="slider-row">
+              <label for="evaporated">Fraction evaporated</label>
+              <output data-out-evaporated for="evaporated">35%</output>
+            </div>
+            <input id="evaporated" name="evaporated" type="range" min="0" max="80" step="1" value="35">
+          </div>
+          <div class="slider-field">
+            <div class="slider-row">
+              <label for="captured">Steam captured</label>
+              <output data-out-captured for="captured">80%</output>
+            </div>
+            <input id="captured" name="captured" type="range" min="0" max="100" step="1" value="80">
+          </div>
+          <div class="slider-field">
+            <div class="slider-row">
+              <label for="community-share">Share of recovered water for communities</label>
+              <output data-out-community-share for="community-share">60%</output>
+            </div>
+            <input id="community-share" name="community-share" type="range" min="0" max="100" step="1" value="60">
+          </div>
+          <button class="btn-secondary" type="button" data-reset>Reset assumptions</button>
+        </div>
+
+        <aside class="sim-card results" aria-live="polite">
+          <h2>Recovered condensate</h2>
+          <p class="big"><span data-recovered>280</span> <span class="unit">m³/day</span></p>
+          <ul class="result-list">
+            <li><span>Community supply allocation</span><strong data-community>168 m³/day</strong></li>
+            <li><span>Aquifer recharge allocation</span><strong data-recharge>112 m³/day</strong></li>
+            <li><span>Vented vapor</span><strong data-vented>70 m³/day</strong></li>
+            <li><span>Concentrated brine</span><strong data-brine>650 m³/day</strong></li>
+          </ul>
+          <p class="result-note">Vented steam is shown in liquid-water equivalent. Vented steam is not recovered water. Allocations are before treatment and distribution losses. Concentrated brine needs approved disposal.</p>
+        </aside>
+      </div>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>(c) 2026 Rain Process</p>
+      <p><a href="mailto:rainprocess@pmseries.com?subject=Rain%20Process">rainprocess@pmseries.com</a></p>
+    </div>
+  </footer>
+  <script src="../js/balance.js"></script>
+  <script src="../js/site.js"></script>
+</body>
+</html>
