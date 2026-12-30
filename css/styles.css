@@ -991,3 +991,239 @@ input[type="range"] {
     transition: none !important;
   }
 }
+
+
+/* ===== Papers & White Paper Article Styles ===== */
+.paper-list {
+  display: grid;
+  gap: 20px;
+  margin-top: 24px;
+}
+
+.paper-card {
+  background: var(--bg-raised);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 26px 28px;
+  box-shadow: var(--shadow);
+}
+
+.paper-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  font-size: 0.92rem;
+  color: var(--muted);
+  margin: 0 0 10px;
+}
+
+.paper-card h2 {
+  font-family: "Fraunces", Georgia, serif;
+  font-size: clamp(1.35rem, 2.4vw, 1.75rem);
+  line-height: 1.2;
+  margin: 0 0 10px;
+}
+
+.paper-card h2 a {
+  text-decoration: none;
+  color: var(--ink);
+}
+
+.paper-card h2 a:hover {
+  color: var(--green);
+  text-decoration: underline;
+}
+
+.paper-card p {
+  margin: 0 0 14px;
+  color: var(--muted);
+  max-width: 72ch;
+}
+
+.paper-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  margin-top: 16px;
+}
+
+.paper-article {
+  background: var(--bg-raised);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: clamp(22px, 4vw, 44px);
+  box-shadow: var(--shadow);
+  margin-top: 20px;
+}
+
+.paper-article-inner {
+  max-width: 78ch;
+}
+
+.paper-article h2 {
+  font-family: "Fraunces", Georgia, serif;
+  font-size: clamp(1.3rem, 2.2vw, 1.65rem);
+  line-height: 1.25;
+  color: var(--green);
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 6px;
+  margin: 34px 0 14px;
+}
+
+.paper-article h2:first-of-type {
+  margin-top: 8px;
+}
+
+.paper-article h3 {
+  font-family: "Source Sans 3", sans-serif;
+  font-size: 1.12rem;
+  font-weight: 700;
+  color: var(--green-mid);
+  margin: 22px 0 8px;
+}
+
+.paper-article p {
+  margin: 0 0 14px;
+  color: var(--ink);
+}
+
+.paper-article ul,
+.paper-article ol {
+  margin: 0 0 16px;
+  padding-left: 1.35rem;
+}
+
+.paper-article li {
+  margin-bottom: 8px;
+}
+
+.paper-callout {
+  background: var(--green-wash);
+  border-left: 4px solid var(--green);
+  border-radius: 0 10px 10px 0;
+  padding: 18px 20px;
+  margin: 20px 0;
+}
+
+.paper-callout--blue {
+  background: #eaf2f6;
+  border-left-color: var(--fresh);
+}
+
+.paper-callout h3 {
+  margin: 0 0 10px;
+  font-size: 1.02rem;
+  color: var(--green);
+}
+
+.paper-callout--blue h3 {
+  color: var(--fresh);
+}
+
+.paper-callout p:last-child,
+.paper-callout ul:last-child {
+  margin-bottom: 0;
+}
+
+.paper-figure {
+  margin: 24px 0;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 14px;
+}
+
+.paper-figure img {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+
+.paper-figure figcaption {
+  margin-top: 10px;
+  font-size: 0.92rem;
+  color: var(--muted);
+  line-height: 1.45;
+}
+
+.chart-data {
+  margin-top: 12px;
+  border-top: 1px solid var(--line);
+  padding-top: 10px;
+  font-size: 0.93rem;
+}
+
+.chart-data summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--green);
+}
+
+.chart-data ul {
+  margin-top: 10px;
+  margin-bottom: 4px;
+}
+
+.table-scroll {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: #fff;
+  margin: 18px 0 12px;
+}
+
+.paper-table {
+  width: 100%;
+  min-width: 660px;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+  line-height: 1.42;
+}
+
+.paper-table th,
+.paper-table td {
+  padding: 10px 12px;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--line);
+}
+
+.paper-table thead th {
+  background: var(--green);
+  color: #fff;
+  font-weight: 600;
+}
+
+.paper-table tbody tr:nth-child(even) {
+  background: #f7f5ef;
+}
+
+.paper-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.table-note {
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.paper-refs {
+  font-size: 0.92rem;
+  color: var(--muted);
+  padding-left: 1.5rem;
+}
+
+.paper-refs li {
+  margin-bottom: 9px;
+  overflow-wrap: anywhere;
+}
+
+.paper-breadcrumb {
+  font-size: 0.92rem;
+  color: var(--muted);
+  margin: 20px 0 6px;
+}
