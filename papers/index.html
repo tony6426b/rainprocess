@@ -79,6 +79,9 @@
   <!-- seo:end -->
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <link rel="preload" href="../fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../fonts/fraunces-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../fonts/source-sans-3-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../css/styles.css">
 </head>
 <body>
@@ -130,6 +133,17 @@
         </div>
       </article>
     </section>
+    <div class="stock-group stock-group--spaced">
+      <figure class="stock-photo stock-photo--wide">
+        <picture>
+          <source type="image/webp" srcset="../images/field-irrigation-480.webp 480w, ../images/field-irrigation-800.webp 800w, ../images/field-irrigation-1120.webp 1120w, ../images/field-irrigation-1600.webp 1600w" sizes="(max-width: 1152px) calc(100vw - 34px), 1118px">
+          <img src="../images/field-irrigation-1120.jpg" srcset="../images/field-irrigation-480.jpg 480w, ../images/field-irrigation-800.jpg 800w, ../images/field-irrigation-1120.jpg 1120w, ../images/field-irrigation-1600.jpg 1600w" sizes="(max-width: 1152px) calc(100vw - 34px), 1118px" width="1120" height="560" alt="Long irrigation line spraying water over a green field, with hills behind" loading="lazy" decoding="async">
+        </picture>
+        <figcaption><span class="stock-label">Stock photo</span> An irrigation line watering a green field.</figcaption>
+      </figure>
+      <p class="stock-note">Illustrative stock photography only; this image does not depict a Rain Process installation, project, partner, or result.</p>
+    </div>
+
     <!-- related-pages:start -->
     <nav class="paper-related" aria-label="Explore Rain Process"><p><a href="../">Process overview</a> · <a href="../simulator/">Flow simulator</a> · <a href="../proposal/">Proposal</a></p></nav>
     <!-- related-pages:end -->
